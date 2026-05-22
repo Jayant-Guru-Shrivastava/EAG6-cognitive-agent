@@ -1,0 +1,17 @@
+[project]
+name = "eag6-agent"
+version = "0.1.0"
+description = "EAG Session 6 — four-layer cognitive agent (memory / perception / decision / action)"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "mcp>=1.0",
+    "ddgs>=6.0",
+    "tavily-python>=0.5",
+    "crawl4ai>=0.4",
+]
+
+[tool.uv]
+package = false

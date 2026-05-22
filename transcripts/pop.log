@@ -1,0 +1,9 @@
+[pop] evaluating perception prompt …
+[pop] wrote /Users/anshika/Session6/pop/perception.json  (score 8/8)
+[pop] evaluating decision prompt …
+[pop] wrote /Users/anshika/Session6/pop/decision.json  (score 8/8)
+
+PROMPT        SCORE     OVERALL_CLARITY
+--------------------------------------------------------------------------------
+perception    8/8       Excellent. This prompt is exceptionally clear, robust, and w
+decision      8/8       Excellent structure, clear instructions for reasoning, tool 

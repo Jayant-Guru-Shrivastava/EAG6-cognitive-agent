@@ -1,0 +1,17 @@
+# Secrets and local-only state
+.env
+state/
+sandbox/
+usage.json
+gateway_v3.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.uv/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
